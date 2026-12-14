@@ -1,0 +1,756 @@
+{
+  "$schema": "https://open.divekit.app/schemas/translations/translations.schema.v1.0.0.json",
+  "meta": {
+    "version": "2026.12.14.1",
+    "generated_at": "2026-12-14T12:00:00Z",
+    "locale": "es-419",
+    "base": "checklists.json",
+    "license": "MIT",
+    "source": "Dive Kit app translations"
+  },
+  "strings": {
+    "rec-pre-dive": {
+      "name": "Control de seguridad previo a la inmersión (BWRAF)",
+      "description": "El control entre compañeros antes de cada inmersión recreativa: chaleco (BCD), lastre, cierres, aire y control final. Recórrelo con tu compañero, en voz alta, de la cabeza a los pies."
+    },
+    "rec-pre-dive-s1": {
+      "title": "B: BCD (chaleco)"
+    },
+    "rec-pre-dive-s1-1": {
+      "label": "Chaleco (BCD) ajustado",
+      "description": "Cinchas ajustadas y nada retorcido. Un chaleco flojo te cambia el trim en cuanto estás en el agua."
+    },
+    "rec-pre-dive-s1-2": {
+      "label": "Tanque bien sujeto en su cincha",
+      "description": "Dale un tirón. El tanque no debe deslizarse ni girar."
+    },
+    "rec-pre-dive-s1-3": {
+      "label": "El inflador y la purga funcionan",
+      "description": "Añade y purga un poco de gas. El aporte debe cortarse limpiamente en cuanto sueltes."
+    },
+    "rec-pre-dive-s1-4": {
+      "label": "Parcialmente inflado para la entrada",
+      "description": "Empuje suficiente para flotar con comodidad en superficie, según tu forma de entrar."
+    },
+    "rec-pre-dive-s1-5": {
+      "label": "Dispositivos de señalización de superficie guardados",
+      "description": "Un silbato y una boya de superficie que puedas alcanzar sin ayuda."
+    },
+    "rec-pre-dive-s1-6": {
+      "label": "El equipo sabe manejar el chaleco de cada uno"
+    },
+    "rec-pre-dive-s2": {
+      "title": "W: Weights (lastre)"
+    },
+    "rec-pre-dive-s2-1": {
+      "label": "La cantidad de lastre adecuada",
+      "description": "Suficiente para mantener una parada de seguridad con el tanque casi vacío, y no más. Vuelve a comprobarlo tras la entrada."
+    },
+    "rec-pre-dive-s2-2": {
+      "label": "Lastre colocado para un buen trim"
+    },
+    "rec-pre-dive-s2-3": {
+      "label": "Las hebillas de suelta rápida funcionan",
+      "description": "Cada cierre se abre con un solo tirón y se vuelve a cerrar."
+    },
+    "rec-pre-dive-s2-4": {
+      "label": "El lastre soltable está libre y despejado",
+      "description": "Nada lo atrapa contra otro material."
+    },
+    "rec-pre-dive-s2-5": {
+      "label": "Un solo tirón suelta lastre suficiente para ganar empuje"
+    },
+    "rec-pre-dive-s2-6": {
+      "label": "El equipo sabe soltar el lastre de cada uno"
+    },
+    "rec-pre-dive-s3": {
+      "title": "R: Releases (cierres)"
+    },
+    "rec-pre-dive-s3-1": {
+      "label": "Todos los cierres abrochados, ajustados y funcionando",
+      "description": "Vuelve a comprobar a la vez los cierres del chaleco y del lastre."
+    },
+    "rec-pre-dive-s3-2": {
+      "label": "El equipo sabe manejar los cierres de cada uno"
+    },
+    "rec-pre-dive-s4": {
+      "title": "A: Air (aire)"
+    },
+    "rec-pre-dive-s4-1": {
+      "label": "Grifos de los tanques abiertos del todo",
+      "description": "Abiertos hasta el final. El equipo lo comprueba mutuamente a la vista y al tacto."
+    },
+    "rec-pre-dive-s4-2": {
+      "label": "Gas suficiente y reserva acordada",
+      "description": "Todos llevan gas para la inmersión planificada más una reserva para llegar a superficie con margen."
+    },
+    "rec-pre-dive-s4-3": {
+      "label": "Manguera del inflador reconectada y funcionando",
+      "description": "Vuelve a comprobar la conexión del inflador del chaleco y del traje seco después de manipular el tanque."
+    },
+    "rec-pre-dive-s4-4": {
+      "label": "Regulador principal y alternativo probados respirando",
+      "description": "Respira de cada segunda etapa. Las dos deben dar gas con facilidad."
+    },
+    "rec-pre-dive-s4-5": {
+      "label": "Alternativo guardado en la zona del pecho",
+      "description": "Sujeto donde un compañero pueda encontrarlo rápido."
+    },
+    "rec-pre-dive-s4-6": {
+      "label": "El equipo sabe dónde lleva cada uno el alternativo"
+    },
+    "rec-pre-dive-s5": {
+      "title": "F: Final check (control final)"
+    },
+    "rec-pre-dive-s5-1": {
+      "label": "Nada suelto, olvidado ni atrapado",
+      "description": "Repasa de la cabeza a los pies en busca de mangueras colgando y puntos de enganche."
+    },
+    "rec-pre-dive-s5-2": {
+      "label": "Computadora de buceo encendida y configurada",
+      "description": "Gas correcto (aire o % de nitrox) y ajustes confirmados."
+    },
+    "rec-pre-dive-s5-3": {
+      "label": "Señales manuales y plan repasados",
+      "description": "Acuerda la profundidad, el tiempo, el punto de retorno y qué hacer en caso de separación."
+    },
+    "rec-pre-dive-s5-4": {
+      "label": "El objetivo es volver sin percances",
+      "description": "Esto va antes que cualquier otro objetivo de la inmersión."
+    },
+    "rec-pre-dive-s5-5": {
+      "label": "Cualquier buzo puede cancelar la inmersión, en cualquier momento",
+      "description": "Por cualquier motivo y sin que nadie pida explicaciones."
+    },
+    "oc-tec-pre-dive": {
+      "name": "Comprobaciones previas técnicas en circuito abierto",
+      "description": "Comprobaciones previas a la inmersión para buceo técnico en circuito abierto: analiza y monta, haz las pruebas de presión y luego revisa el material de la cabeza a los pies con tu equipo. Adapta la lista a tu formación."
+    },
+    "oc-tec-pre-dive-s1": {
+      "title": "Preparación previa"
+    },
+    "oc-tec-pre-dive-s1-1": {
+      "label": "Analiza personalmente cada tanque",
+      "description": "Analiza cada tanque antes de montarlo y confirma que la etiqueta coincide. Si lleva aislador, ábrelo primero."
+    },
+    "oc-tec-pre-dive-s1-2": {
+      "label": "Monta el equipo con los tanques abiertos del todo",
+      "description": "Montado y listo para ponértelo."
+    },
+    "oc-tec-pre-dive-s1-3": {
+      "label": "Respira de cada regulador",
+      "description": "Cada uno debe respirarse con facilidad y sin flujo continuo."
+    },
+    "oc-tec-pre-dive-s1-4": {
+      "label": "Prueba de presión del ala",
+      "description": "Ínflala del todo y comprueba que aguanta. Si es doble, prueba cada vejiga por separado."
+    },
+    "oc-tec-pre-dive-s1-5": {
+      "label": "Prueba de presión positiva de los reguladores",
+      "description": "Anota la lectura del manómetro (SPG), cierra el grifo del tanque y espera. La lectura no debe bajar."
+    },
+    "oc-tec-pre-dive-s1-6": {
+      "label": "Prueba de presión negativa de los reguladores",
+      "description": "Respira del regulador hasta que deje de dar gas. El SPG debe marcar cero y no volver a subir."
+    },
+    "oc-tec-pre-dive-s1-7": {
+      "label": "Comprueba la presión de gas en cada SPG",
+      "description": "Abre el grifo con el aislador abierto del todo y confirma que hay gas suficiente. Deja los tanques de deco y de stage presurizados pero cerrados."
+    },
+    "oc-tec-pre-dive-s1-8": {
+      "label": "Anota las presiones de retorno y la presión mínima de ascenso",
+      "description": "Escríbelas en una pizarra y confírmalas con el equipo."
+    },
+    "oc-tec-pre-dive-s1-9": {
+      "label": "Ponte el equipo y ajústalo",
+      "description": "Abre los tanques del gas de fondo antes de ponerte el equipo."
+    },
+    "oc-tec-pre-dive-s2": {
+      "title": "Control en equipo de la cabeza a los pies"
+    },
+    "oc-tec-pre-dive-s2-1": {
+      "label": "Capucha puesta"
+    },
+    "oc-tec-pre-dive-s2-2": {
+      "label": "Máscara lista o ya puesta"
+    },
+    "oc-tec-pre-dive-s2-3": {
+      "label": "Reguladores: manguera larga libre para darla",
+      "description": "Respira de cada regulador una vez más."
+    },
+    "oc-tec-pre-dive-s2-4": {
+      "label": "Grifos de los tanques en su posición",
+      "description": "Gas de fondo y bailout abiertos. Tanques de deco y de stage presurizados pero cerrados."
+    },
+    "oc-tec-pre-dive-s2-5": {
+      "label": "El inflador del ala funciona",
+      "description": "Comprueba también el inflado oral y que llegas al inflador de respaldo, si lo llevas."
+    },
+    "oc-tec-pre-dive-s2-6": {
+      "label": "Inflador del traje seco conectado y funcionando",
+      "description": "Tanque de inflado abierto si es independiente. Manguera de respaldo a mano."
+    },
+    "oc-tec-pre-dive-s2-7": {
+      "label": "Computadoras de buceo y temporizadores configurados",
+      "description": "Encendidos, cargados y con los gases correctos."
+    },
+    "oc-tec-pre-dive-s2-8": {
+      "label": "Lastre puesto, cierres al alcance"
+    },
+    "oc-tec-pre-dive-s2-9": {
+      "label": "Las válvulas de purga del ala funcionan y están al alcance"
+    },
+    "oc-tec-pre-dive-s2-10": {
+      "label": "Linternas comprobadas",
+      "description": "La principal encendida, las de respaldo funcionando y guardadas."
+    },
+    "oc-tec-pre-dive-s2-11": {
+      "label": "Máscara de respaldo guardada y al alcance",
+      "description": "Con antivaho y fácil de sacar."
+    },
+    "oc-tec-pre-dive-s2-12": {
+      "label": "Resto del material al alcance",
+      "description": "Boya de superficie y carrete, herramienta de corte, dispositivos de señalización y pizarra, todo al alcance."
+    },
+    "tec-plan": {
+      "name": "Repaso del plan de inmersión técnica",
+      "description": "Repasa el plan en voz alta antes de una inmersión técnica: misión, logística, narcosis, gas, descompresión, oxígeno y protección térmica. Es un repaso de ideas, no del material."
+    },
+    "tec-plan-s1": {
+      "title": "Misión"
+    },
+    "tec-plan-s1-1": {
+      "label": "La misión principal es volver sin lesiones",
+      "description": "Todos están de acuerdo en que esto va antes que cualquier otro objetivo."
+    },
+    "tec-plan-s1-2": {
+      "label": "La misión es realista para esta inmersión"
+    },
+    "tec-plan-s1-3": {
+      "label": "Misión simplificada al máximo"
+    },
+    "tec-plan-s1-4": {
+      "label": "Todo el equipo entiende y acepta el plan"
+    },
+    "tec-plan-s1-5": {
+      "label": "Cada uno es capaz de cumplir su papel"
+    },
+    "tec-plan-s1-6": {
+      "label": "Ensayado en tierra o en aguas poco profundas si es posible"
+    },
+    "tec-plan-s2": {
+      "title": "Logística"
+    },
+    "tec-plan-s2-1": {
+      "label": "Papeles del equipo acordados",
+      "description": "Quién lleva qué y quién hace qué."
+    },
+    "tec-plan-s2-2": {
+      "label": "Lugar y hora de encuentro fijados"
+    },
+    "tec-plan-s2-3": {
+      "label": "Suministro de gas organizado",
+      "description": "Llenados y rellenos reservados o ya disponibles."
+    },
+    "tec-plan-s2-4": {
+      "label": "Material resuelto",
+      "description": "Alquileres y repuestos organizados."
+    },
+    "tec-plan-s2-5": {
+      "label": "Plan de emergencia conocido",
+      "description": "Cómo pedir ayuda, dónde están el oxígeno y el botiquín, la ruta de evacuación y la cámara hiperbárica más cercana."
+    },
+    "tec-plan-s2-6": {
+      "label": "Apoyo y vigilancia en superficie informados"
+    },
+    "tec-plan-s3": {
+      "title": "Narcosis por gas inerte"
+    },
+    "tec-plan-s3-1": {
+      "label": "El plan mantiene la narcosis bajo control",
+      "description": "Bucea a la menor profundidad que permita el objetivo."
+    },
+    "tec-plan-s3-2": {
+      "label": "Profundidad narcótica equivalente dentro de los límites",
+      "description": "Se recomienda una profundidad narcótica equivalente (END) de 30 m (100 ft) o menos, y de 40 m (130 ft) como máximo."
+    },
+    "tec-plan-s3-3": {
+      "label": "Densidad del gas dentro de los límites",
+      "description": "Mantén la densidad del gas en 5.2 g/l o menos, y en 6.3 g/l como máximo, en el punto más profundo."
+    },
+    "tec-plan-s4": {
+      "title": "Gas"
+    },
+    "tec-plan-s4-1": {
+      "label": "La elección de gases tiene sentido",
+      "description": "Disponibilidad, descompresión, exposición al oxígeno, narcosis y densidad, todo sopesado."
+    },
+    "tec-plan-s4-2": {
+      "label": "Volúmenes de gas calculados",
+      "description": "Según el consumo, el esfuerzo, la reserva prevista y el tamaño del tanque."
+    },
+    "tec-plan-s4-3": {
+      "label": "Cada tanque analizado por el buzo que lo respira"
+    },
+    "tec-plan-s4-4": {
+      "label": "Cada tanque claramente etiquetado"
+    },
+    "tec-plan-s5": {
+      "title": "Descompresión"
+    },
+    "tec-plan-s5-1": {
+      "label": "Ascenso planificado",
+      "description": "Calculado con software o con una computadora de buceo, con el tiempo de ascenso y las paradas."
+    },
+    "tec-plan-s5-2": {
+      "label": "Contingencias planificadas",
+      "description": "Más profundidad o más tiempo, y pérdida del gas de fondo o del gas de deco."
+    },
+    "tec-plan-s5-3": {
+      "label": "Llevas un plan de respaldo",
+      "description": "Una segunda computadora o tablas impresas."
+    },
+    "tec-plan-s6": {
+      "title": "Oxígeno"
+    },
+    "tec-plan-s6-1": {
+      "label": "Presión parcial de oxígeno (PPO₂) del gas de fondo de 1.4 bar como máximo a la profundidad máxima"
+    },
+    "tec-plan-s6-2": {
+      "label": "Todo cambio de gas se hace con 1.4 bar de PPO₂ o menos"
+    },
+    "tec-plan-s6-3": {
+      "label": "Gases de deco de 1.6 bar de PPO₂ como máximo a la profundidad de la parada"
+    },
+    "tec-plan-s6-4": {
+      "label": "CNS y OTU dentro de los límites aceptados",
+      "description": "El reloj del sistema nervioso central (CNS) y las unidades de toxicidad del oxígeno (OTU) de toda la inmersión."
+    },
+    "tec-plan-s7": {
+      "title": "Exposición térmica"
+    },
+    "tec-plan-s7-1": {
+      "label": "Protección térmica adecuada a la inmersión",
+      "description": "Suficiente abrigo para el tiempo previsto más un exceso razonable."
+    },
+    "tec-plan-s7-2": {
+      "label": "Traje seco revisado si se usa",
+      "description": "Válvulas, cremallera y sellos de cuello y muñecas en buen estado. Gas de inflado independiente si se usa, y nada de helio para inflar el traje."
+    },
+    "tec-plan-s7-3": {
+      "label": "Flotabilidad del traje húmedo planificada si se usa",
+      "description": "Ten en cuenta la compresión del traje en profundidad, con un plan de flotabilidad de respaldo."
+    },
+    "jj-land-prep": {
+      "name": "JJ-CCR: preparación en tierra",
+      "description": "Montaje completo del sistema y comprobaciones antes de salir. Según el manual del JJ-CCR. Edítala para adaptarla a tu unidad y a tu formación."
+    },
+    "jj-land-prep-s1": {
+      "title": "Valoración y suministros"
+    },
+    "jj-land-prep-s1-1": {
+      "label": "Comprueba que tienes buena salud, has descansado y estás en calma",
+      "description": "Si no te sientes en condiciones para la inmersión, lo más prudente es no bucear."
+    },
+    "jj-land-prep-s1-2": {
+      "label": "Rellena el filtro con cal sodada nueva, sin usar",
+      "description": "Nunca reutilices cal sodada de una inmersión anterior. Anota el relleno para llevar la cuenta del uso del filtro."
+    },
+    "jj-land-prep-s1-3": {
+      "label": "Analiza los tanques de oxígeno y de diluyente",
+      "description": "Confirma el contenido y comprueba que hay presión suficiente para la inmersión planificada."
+    },
+    "jj-land-prep-s1-4": {
+      "label": "Prepara suficiente bailout para la inmersión",
+      "description": "Planifica el bailout para el peor caso. Nunca se lleva demasiado gas de bailout."
+    },
+    "jj-land-prep-s2": {
+      "title": "Montaje"
+    },
+    "jj-land-prep-s2-1": {
+      "label": "Fija los tanques de oxígeno y de diluyente a la unidad"
+    },
+    "jj-land-prep-s2-2": {
+      "label": "Coloca el canister del filtro y cierra el cabezal"
+    },
+    "jj-land-prep-s2-3": {
+      "label": "Comprueba que las válvulas de hongo cierran en ambos sentidos",
+      "description": "Respira con suavidad contra cada lado cerrado del circuito. No debe pasar gas por una válvula cerrada."
+    },
+    "jj-land-prep-s2-4": {
+      "label": "Conecta todas las mangueras y revisa las juntas tóricas",
+      "description": "Las juntas tóricas deben estar limpias y sin daños. Confirma que la DSV abre y cierra con suavidad."
+    },
+    "jj-land-prep-s3": {
+      "title": "Comprobaciones del sistema"
+    },
+    "jj-land-prep-s3-1": {
+      "label": "Abre los grifos de los dos tanques y comprueba las presiones"
+    },
+    "jj-land-prep-s3-2": {
+      "label": "Comprueba la presión intermedia de las dos primeras etapas",
+      "description": "Especificación del JJ-CCR: diluyente de 9 a 10 bar, oxígeno de 7 a 7.5 bar. No bucees si algún valor está fuera de rango."
+    },
+    "jj-land-prep-s3-3": {
+      "label": "Prueba las dos válvulas de adición manual y la ADV"
+    },
+    "jj-land-prep-s3-4": {
+      "label": "Prueba el inflador del ala"
+    },
+    "jj-land-prep-s3-5": {
+      "label": "Prueba la DSV en las dos posiciones"
+    },
+    "jj-land-prep-s4": {
+      "title": "Pruebas de estanqueidad"
+    },
+    "jj-land-prep-s4-1": {
+      "label": "Haz una prueba de presión positiva",
+      "description": "Llena el circuito hasta que purgue la válvula de sobrepresión, cierra la DSV y espera. Al volver a abrirla, todavía debe salir presión."
+    },
+    "jj-land-prep-s4-2": {
+      "label": "Purga el circuito con la válvula de purga del contrapulmón"
+    },
+    "jj-land-prep-s4-3": {
+      "label": "Haz una prueba de presión negativa",
+      "description": "Cierra los grifos de los dos tanques, respira el circuito hasta hacer el vacío, cierra la DSV y espera. La membrana de la ADV debe quedarse hundida."
+    },
+    "jj-land-prep-s5": {
+      "title": "Electrónica y puesta en marcha"
+    },
+    "jj-land-prep-s5-1": {
+      "label": "Vuelve a abrir los grifos de los dos tanques"
+    },
+    "jj-land-prep-s5-2": {
+      "label": "Enciende el controlador y el HUD"
+    },
+    "jj-land-prep-s5-3": {
+      "label": "Calibra las células de oxígeno en el controlador y el HUD",
+      "description": "Anota las lecturas de las células para detectar con el tiempo una célula que deriva."
+    },
+    "jj-land-prep-s5-4": {
+      "label": "Comprueba la tensión de las baterías del controlador y del solenoide"
+    },
+    "jj-land-prep-s5-5": {
+      "label": "Prerrespira el circuito de 2 a 3 minutos",
+      "description": "Vigila que la PPO₂ se mantenga cerca del setpoint mientras respiras. La prerrespiración no detecta con certeza un filtro que falla, así que nunca te saltes las comprobaciones anteriores."
+    },
+    "jj-land-prep-s5-6": {
+      "label": "Cierra la DSV y los grifos de los dos tanques"
+    },
+    "jj-pre-dive": {
+      "name": "JJ-CCR: justo antes de bucear",
+      "description": "Comprobaciones finales justo antes de equiparte y entrar al agua. Según el manual del JJ-CCR. Edítala para adaptarla a tu unidad y a tu formación."
+    },
+    "jj-pre-dive-s1": {
+      "title": "Comprobaciones finales"
+    },
+    "jj-pre-dive-s1-1": {
+      "label": "Abre los grifos de los dos tanques y comprueba las presiones"
+    },
+    "jj-pre-dive-s1-2": {
+      "label": "Prueba las dos válvulas de adición manual y la ADV"
+    },
+    "jj-pre-dive-s1-3": {
+      "label": "Prueba el inflador del ala"
+    },
+    "jj-pre-dive-s1-4": {
+      "label": "Prueba la DSV en las dos posiciones"
+    },
+    "jj-pre-dive-s1-5": {
+      "label": "Haz una prueba de presión positiva y otra negativa",
+      "description": "Basta con una espera corta en cada sentido para confirmar que el circuito sigue estanco."
+    },
+    "jj-pre-dive-s1-6": {
+      "label": "Enciende el controlador y el HUD"
+    },
+    "jj-pre-dive-s1-7": {
+      "label": "Comprueba los setpoints bajo y alto"
+    },
+    "jj-pre-dive-s1-8": {
+      "label": "Prerrespira el circuito al menos de 2 a 3 minutos",
+      "description": "Vigila la PPO₂ mientras respiras. Para e investiga si notas algún síntoma: dolor de cabeza, mareo, falta de aire."
+    },
+    "jj-in-water": {
+      "name": "JJ-CCR: tras entrar al agua",
+      "description": "Comprobaciones en superficie justo después de entrar al agua, antes de dejar la superficie. Repásalas antes de entrar. Según el manual del JJ-CCR."
+    },
+    "jj-in-water-s1": {
+      "title": "Comprobaciones en superficie"
+    },
+    "jj-in-water-s1-1": {
+      "label": "Control de burbujas en los primeros 6 m (20 ft)",
+      "description": "Acuerda el control de burbujas con tu compañero antes de descender. Nunca sigas bajando sin hacerlo."
+    },
+    "jj-in-water-s1-2": {
+      "label": "Comprueba las lecturas del controlador y del HUD"
+    },
+    "jj-in-water-s1-3": {
+      "label": "Comprueba que todo está enganchado, guardado y al alcance"
+    },
+    "fx-functionality": {
+      "name": "FX CCR: comprobación de funcionamiento",
+      "description": "La FX-CCR Functionality Checklist v1.5 (kit de calibración) de Sub-Gravity, puntos 1 a 13 en su orden: tanques, filtro, comprobación de células, pruebas de presión, baterías y prerrespiración. Hazla al montar la unidad. ¿Vas a bucear enseguida? Sigue con las comprobaciones previas del FX CCR. ¿Aún no vas a bucear? Cierra los grifos de los tanques de O₂ y de diluyente, despresuriza las mangueras, apaga la electrónica y asegura la unidad. Válida solo para esa unidad. Edítala para adaptarla a tu unidad y a tu formación."
+    },
+    "fx-functionality-s1": {
+      "title": "Comprobaciones de funcionamiento"
+    },
+    "fx-functionality-s1-1": {
+      "label": "Instala tanques de gas analizados y etiquetados"
+    },
+    "fx-functionality-s1-2": {
+      "label": "Comprobación de las válvulas de hongo y la boquilla"
+    },
+    "fx-functionality-s1-3": {
+      "label": "Enciende el controlador y el secundario",
+      "description": "A. Cambia al setpoint 0.19."
+    },
+    "fx-functionality-s1-4": {
+      "label": "Comprueba la duración restante del filtro",
+      "description": "A. Si hace falta, vuelve a rellenar el filtro e instálalo en el canister.\nB. Comprueba que la trampa de agua está bien instalada.\nC. Comprueba que el cabezal está instalado con las dos líneas de bloqueo en su sitio.\nD. Pon el temporizador del filtro (stack timer) al tiempo que corresponda."
+    },
+    "fx-functionality-s1-5": {
+      "label": "Comprueba los mV y la calibración",
+      "description": "A. Anota las lecturas de mV y de presión parcial de oxígeno (PPO₂) en aire.\nB. Con el kit de calibración, purga el cabezal con oxígeno hasta que las lecturas de mV y de PPO₂ se estabilicen.\nC. Compara los valores esperados con los medidos.\nD. Si hace falta, calibra según el manual.\n\nEsperado en aire: de 8.5 a 13 mV por célula (S1, S2, S3). Esperado en O₂: el valor medido en aire dividido entre 0.21. El valor medido en O₂ debe quedar a no más de 2 mV y 0.05 de PPO₂ de los valores esperados. Estas cifras suponen un 100 % de oxígeno; con menos (por ejemplo, un 93 %), ajusta el cálculo."
+    },
+    "fx-functionality-s1-6": {
+      "label": "Comprueba todas las conexiones (roscadas y de bayoneta)"
+    },
+    "fx-functionality-s1-7": {
+      "label": "Prueba de presión negativa (1 minuto como mínimo)",
+      "description": "A. Abre la BOV.\nB. Inhala de la BOV en modo CC y exhala por la nariz hasta que los contrapulmones queden totalmente colapsados.\nC. Cierra la BOV.\nD. Espera un minuto (como mínimo) y busca señales de fugas."
+    },
+    "fx-functionality-s1-8": {
+      "label": "Prueba de presión positiva (1 minuto como mínimo)",
+      "description": "A. Cierra la OPV del contrapulmón.\nB. Llena el circuito del todo hasta que purgue la OPV.\nC. Espera un minuto y busca señales de fugas.\nD. Abre la BOV para liberar la presión y luego cierra la BOV.\nE. Abre la OPV del contrapulmón."
+    },
+    "fx-functionality-s1-9": {
+      "label": "Comprueba la ADV, la BOV y las MAV",
+      "description": "A. Abre despacio los tanques de diluyente y de oxígeno.\nB. Inhala de la BOV (con precaución si usas un diluyente hipóxico).\nC. Abre la BOV e inhala del circuito hasta que actúe la ADV.\nD. Confirma que funcionan las MAV de diluyente y de O₂."
+    },
+    "fx-functionality-s1-10": {
+      "label": "Prueba de fugas de diluyente y O₂ (30 segundos como mínimo)",
+      "description": "A. Abre despacio los tanques de diluyente y de oxígeno para que las mangueras se presuricen.\nB. Cierra los grifos.\nC. Vigila si hay pérdida de presión (30 segundos como mínimo). Anota las presiones inicial y final de diluyente y de O₂.\nD. Abre los tanques de diluyente y de oxígeno."
+    },
+    "fx-functionality-s1-11": {
+      "label": "Comprueba las baterías del cabezal y de las pantallas",
+      "description": "A. Cambia el FX CCR al setpoint LOW.\nB. El solenoide se dispara y se comprueba la inyección de O₂.\nC. Cambia el FX CCR al setpoint 0.19.\nD. Comprueba el estado de las baterías B1, B2 y de todas las consolas / NERD.\n\nB1 y B2: si están por debajo de 3.9 V (un 62 % aprox.), cámbialas o recárgalas antes de continuar.\nConsolas / NERD: amarillo significa que hay que cambiar o cargar la batería. Rojo significa que hay que cambiarla o cargarla de inmediato."
+    },
+    "fx-functionality-s1-12": {
+      "label": "Ajustes de la computadora (principal y secundaria)",
+      "description": "A. Gases de CC y de bailout.\nB. Setpoint bajo y alto.\nC. Ajustes de deco."
+    },
+    "fx-functionality-s1-13": {
+      "label": "Prerrespiración (5 minutos)",
+      "description": "A. Cambia el FX CCR al setpoint LOW.\nB. Tápate la nariz y empieza a respirar del FX CCR, en un lugar y una postura sin riesgo.\nC. Observa que se mantiene el setpoint y que funciona el HUD.\nD. Presta atención a cómo te sientes y a cómo funciona el CCR."
+    },
+    "fx-pre-dive": {
+      "name": "FX CCR: comprobaciones previas a la inmersión",
+      "description": "La FX-CCR Functionality Checklist v1.5 (kit de calibración) de Sub-Gravity, puntos 14 a 20: las comprobaciones junto al agua tras la comprobación de funcionamiento, que terminan con la rutina previa al salto. Válida solo para esa unidad. Edítala para adaptarla a tu unidad y a tu formación."
+    },
+    "fx-pre-dive-s1": {
+      "title": "Comprobaciones previas"
+    },
+    "fx-pre-dive-s1-1": {
+      "label": "¿Pruebas de presión positiva y negativa hechas?"
+    },
+    "fx-pre-dive-s1-2": {
+      "label": "¿Lastre correcto?"
+    },
+    "fx-pre-dive-s1-3": {
+      "label": "¿HUD y pantallas de muñeca encendidos?"
+    },
+    "fx-pre-dive-s1-4": {
+      "label": "¿Grifos de los tanques abiertos?"
+    },
+    "fx-pre-dive-s1-5": {
+      "label": "Comprueba el setpoint y el contenido del circuito"
+    },
+    "fx-pre-dive-s1-6": {
+      "label": "Ponte el FX CCR"
+    },
+    "fx-pre-dive-s1-7": {
+      "label": "Rutina CCR previa al salto",
+      "description": "1. Empieza a respirar de la unidad.\n2. Comprueba: ADV, BOV, MAV de O₂, MAV de dil; inflador del ala y del traje seco.\n3. Comprueba las presiones de los tanques: O₂, dil; bailout de OC.\n4. Observa que se mantiene el setpoint.\n5. Entra al agua cuando todo esté listo.\n6. Completa el S-drill.\n7. Recuerda la regla n.º 1 del buceo con CCR: ¡conoce siempre tu PPO₂!"
+    },
+    "fx-after-dive": {
+      "name": "FX CCR: después de la inmersión",
+      "description": "Todo lo que pide el manual del FX CCR una vez terminada la inmersión. Los pasos 6 a 13 solo son necesarios si no vas a hacer otra inmersión el mismo día. Reproducida del FX CCR User Manual 2025.1 (iQsub Technologies). Válida solo para esa unidad. Edítala para adaptarla a tu unidad y a tu formación."
+    },
+    "fx-after-dive-s1": {
+      "title": "Fuera del agua"
+    },
+    "fx-after-dive-s1-1": {
+      "label": "No cierres nunca los grifos de los tanques hasta que la unidad FX CCR esté fuera del agua."
+    },
+    "fx-after-dive-s1-2": {
+      "label": "Saca la unidad del agua."
+    },
+    "fx-after-dive-s1-3": {
+      "label": "Apaga la consola del controlador principal."
+    },
+    "fx-after-dive-s1-4": {
+      "label": "Apaga el Head-Up Display (o el NERD2, si está instalado) y seca sus contactos húmedos."
+    },
+    "fx-after-dive-s1-5": {
+      "label": "Cierra los grifos de los tanques de oxígeno y de diluyente y desconecta el tanque de diluyente externo."
+    },
+    "fx-after-dive-s2": {
+      "title": "Desmontaje y enjuague"
+    },
+    "fx-after-dive-s2-1": {
+      "label": "Desconecta de la unidad las piezas en L con las tráqueas y desconecta la BOV."
+    },
+    "fx-after-dive-s2-2": {
+      "label": "Enjuaga las tráqueas y las piezas en L con agua dulce, cuélgalas en vertical y déjalas secar."
+    },
+    "fx-after-dive-s2-3": {
+      "label": "Enjuaga la BOV con agua dulce.",
+      "description": "Luego pon el mando de la válvula en una posición intermedia entre CC y OC y deja secar la BOV."
+    },
+    "fx-after-dive-s2-4": {
+      "label": "Abre del todo la cremallera perimetral de la funda del FX y saca los contrapulmones.",
+      "description": "Desconecta los contrapulmones de los conectores de bayoneta del cabezal y de la tapa; después desbloquea y saca los racores superiores y la OPV de los ojales de la funda."
+    },
+    "fx-after-dive-s2-5": {
+      "label": "Enjuaga los contrapulmones con agua dulce.",
+      "description": "Cuélgalos con el soporte de secado que viene con la unidad y déjalos secar."
+    },
+    "fx-after-dive-s3": {
+      "title": "Secado de la unidad"
+    },
+    "fx-after-dive-s3-1": {
+      "label": "Separa el cabezal del FX del canister y saca el portasensores para secar los sensores."
+    },
+    "fx-after-dive-s3-2": {
+      "label": "Quita el filtro y déjalo fuera para que se seque."
+    },
+    "fx-after-dive-s3-3": {
+      "label": "Seca el canister del FX con un paño."
+    },
+    "chaos-gue": {
+      "name": "CHAOS (GUE)",
+      "description": "La comprobación de rebreather de GUE, que se hace durante la prerrespiración: controlador, HUD, ADV, O₂ y síntomas."
+    },
+    "chaos-gue-s1": {
+      "title": "Comprobación CHAOS"
+    },
+    "chaos-gue-s1-1": {
+      "label": "C: Controlador calibrado",
+      "description": "Comprueba que el controlador está calibrado y que las lecturas de las células coinciden entre sí."
+    },
+    "chaos-gue-s1-2": {
+      "label": "H: HUD calibrado",
+      "description": "Comprueba que el HUD coincide con el controlador y que se ven todas las señales."
+    },
+    "chaos-gue-s1-3": {
+      "label": "A: La ADV funciona",
+      "description": "Inhala con fuerza contra el circuito para confirmar que la ADV se dispara y añade diluyente."
+    },
+    "chaos-gue-s1-4": {
+      "label": "O: La adición de O₂ funciona",
+      "description": "Observa cómo se dispara el solenoide y confirma que la PPO₂ se mantiene en el setpoint."
+    },
+    "chaos-gue-s1-5": {
+      "label": "S: Control de síntomas",
+      "description": "Prerrespira y vigila si tienes síntomas: dolor de cabeza, mareo, sabor u olor extraños. Cualquier síntoma significa no bucear."
+    },
+    "gue-edge": {
+      "name": "GUE EDGE: control previo en equipo",
+      "description": "El control en equipo que se hace en voz alta antes de cada inmersión: Goal, Unified team, Equipment, Exposure, Decompression, Gas, Environment (objetivo, equipo unificado, material, exposición, descompresión, gas y entorno)."
+    },
+    "gue-edge-s1": {
+      "title": "Control en equipo"
+    },
+    "gue-edge-s1-1": {
+      "label": "G: Goal (objetivo)",
+      "description": "Acuerda para qué es la inmersión, el recorrido y la condición de retorno."
+    },
+    "gue-edge-s1-2": {
+      "label": "U: Unified team (equipo unificado)",
+      "description": "Confirma que todos están en condiciones de bucear, que los papeles están asignados y que el orden está acordado."
+    },
+    "gue-edge-s1-3": {
+      "label": "E: Equipment (material)",
+      "description": "Cada buzo confirma su propio material: grifos abiertos, reguladores que respiran bien, ala que mantiene el gas, linternas que funcionan."
+    },
+    "gue-edge-s1-4": {
+      "label": "E: Exposure (exposición)",
+      "description": "Confirma los límites de profundidad y tiempo, y que la protección térmica de todos se ajusta al plan."
+    },
+    "gue-edge-s1-5": {
+      "label": "D: Decompression (descompresión)",
+      "description": "Acuerda el plan de ascenso: paradas, gases y contingencias."
+    },
+    "gue-edge-s1-6": {
+      "label": "G: Gas",
+      "description": "Confirma que cada tanque está analizado y etiquetado, y acuerda el plan de gas."
+    },
+    "gue-edge-s1-7": {
+      "label": "E: Environment (entorno)",
+      "description": "Repasa las condiciones, los puntos de entrada y salida y cualquier peligro del lugar."
+    },
+    "tdi-start": {
+      "name": "TDI START: control previo en equipo",
+      "description": "El control en equipo de TDI antes de cada inmersión técnica: S-drill, Team, Air, Route, Tables (S-drill, equipo, gas, ruta y tablas)."
+    },
+    "tdi-start-s1": {
+      "title": "Control START"
+    },
+    "tdi-start-s1-1": {
+      "label": "S: S-drill y control de burbujas",
+      "description": "En superficie o en aguas poco profundas, haz un breve intercambio de gas con la manguera larga y pide a un compañero que revise tus grifos, primeras etapas y mangueras en busca de burbujas."
+    },
+    "tdi-start-s1-2": {
+      "label": "T: Team (material del equipo)",
+      "description": "Revisa a cada buzo de la cabeza a los pies: está todo lo necesario, funciona y está bien guardado."
+    },
+    "tdi-start-s1-3": {
+      "label": "A: Air (cotejo de gases)",
+      "description": "Tanques principales abiertos, tanques de stage y de deco presurizados. Comprueba cada presión y confirma la profundidad máxima operativa (MOD) de cada tanque."
+    },
+    "tdi-start-s1-4": {
+      "label": "R: Route (ruta)",
+      "description": "Acuerda el orden del equipo, la dirección, el objetivo y los puntos de referencia de la inmersión."
+    },
+    "tdi-start-s1-5": {
+      "label": "T: Tables (tablas)",
+      "description": "Repasa la profundidad máxima planificada, los tiempos totales, los cambios de gas y las paradas obligatorias."
+    },
+    "post-dive": {
+      "name": "CCR: después de la inmersión y limpieza",
+      "description": "Recoge la unidad después de bucear para que el próximo montaje parta de un estado conocido."
+    },
+    "post-dive-s1": {
+      "title": "Después de la inmersión"
+    },
+    "post-dive-s1-1": {
+      "label": "Anota las presiones que quedan en los tanques"
+    },
+    "post-dive-s1-2": {
+      "label": "Anota el tiempo de filtro usado",
+      "description": "Suma el tiempo total de esta inmersión al acumulado del canister para saber cuánto queda."
+    },
+    "post-dive-s1-3": {
+      "label": "Anota lo que haya que arreglar antes de la próxima inmersión"
+    },
+    "post-dive-s2": {
+      "title": "Limpieza y almacenamiento"
+    },
+    "post-dive-s2-1": {
+      "label": "Enjuaga el exterior de la unidad con agua dulce"
+    },
+    "post-dive-s2-2": {
+      "label": "Desmonta el circuito respiratorio"
+    },
+    "post-dive-s2-3": {
+      "label": "Limpia y desinfecta los contrapulmones, las tráqueas y la boquilla",
+      "description": "Sigue el manual de tu unidad para los desinfectantes aprobados y los tiempos de remojo."
+    },
+    "post-dive-s2-4": {
+      "label": "Seca todo por completo antes de guardarlo"
+    },
+    "post-dive-s2-5": {
+      "label": "Carga o revisa las baterías"
+    }
+  }
+}
