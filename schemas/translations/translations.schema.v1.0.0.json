@@ -12,7 +12,7 @@
       "properties": {
         "version": { "type": "string", "description": "Date-based tag (e.g. '2026.11.01.1')." },
         "generated_at": { "type": "string", "format": "date-time", "description": "ISO timestamp when the file was last generated." },
-        "locale": { "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$", "description": "BCP 47 language tag of the translation. Example: 'de'." },
+        "locale": { "type": "string", "pattern": "^[a-z]{2}(-([A-Z]{2}|[0-9]{3}))?$", "description": "BCP 47 language tag of the translation: a language, optionally with a region (two letters or a UN M.49 number). Examples: 'de', 'es-419'." },
         "base": { "type": "string", "enum": ["checklists.json", "dive-signals.json"], "description": "The base dataset in datasets/ whose ids and fields this file translates." },
         "license": { "type": "string", "description": "SPDX licence id: the base dataset's licence." },
         "source": { "type": "string", "description": "Where the translations were taken from." }

@@ -30,7 +30,7 @@ divekit-open-data/
 │ ├── dive-signals.json
 │ ├── checklists.json
 │ ├── i18n/               # Translations: <locale>/dive-signals.json, <locale>/checklists.json
-│ │ ├── de/  ko/  pl/  ru/  sv/  tr/  zh/
+│ │ ├── de/  es/  es-419/  ko/  pl/  ru/  sv/  tr/  zh/
 │ ├── references.json
 │ ├── search-sources.json
 │ └── LICENSE.md
@@ -120,7 +120,7 @@ divekit-open-data/
 | **Dive Signals Schema**         | JSON Schema for validating dive signal data                        | [View Schema →](https://open.divekit.app/schemas/dive-signals/dive-signals.schema.v1.0.0.json)          |
 | **Checklists Dataset**          | The Dive Kit app's checklist presets, step by step, with timers, note fields and the source each follows | [View JSON →](https://open.divekit.app/datasets/checklists.json)                                        |
 | **Checklists Schema**           | JSON Schema for validating checklist data                          | [View Schema →](https://open.divekit.app/schemas/checklists/checklists.schema.v1.0.0.json)              |
-| **Translations**                | Dive signals and checklists in de, pl, ru, sv, tr, zh and ko, keyed by the base ids | [Browse →](https://github.com/majani-plus/divekit-open-data/tree/main/datasets/i18n)                     |
+| **Translations**                | Dive signals and checklists in de, es, es-419, pl, ru, sv, tr, zh and ko, keyed by the base ids | [Browse →](https://github.com/majani-plus/divekit-open-data/tree/main/datasets/i18n)                     |
 | **Translations Schema**         | JSON Schema for validating a translation file                      | [View Schema →](https://open.divekit.app/schemas/translations/translations.schema.v1.0.0.json)          |
 | **References Dataset**          | Vetted papers, books, standards and articles behind Dive Kit, with topics and what each is authoritative for | [View JSON →](https://open.divekit.app/datasets/references.json)                                        |
 | **References Schema**           | JSON Schema for validating reference records                                                                 | [View Schema →](https://open.divekit.app/schemas/references/references.schema.v1.1.0.json)               |
@@ -184,7 +184,7 @@ A search source record:
 
 ## 🌍 Translations
 
-The dive signals and checklists come in German, Polish, Russian, Swedish, Turkish, Chinese and Korean. They are maintained here, and the Dive Kit app reads them from this repository. Each locale has one file per base dataset, `datasets/i18n/<locale>/dive-signals.json` and `datasets/i18n/<locale>/checklists.json`, whose `strings` map a base id to that record's translated fields:
+The dive signals and checklists come in German, Spanish (Spain and Latin America), Polish, Russian, Swedish, Turkish, Chinese and Korean. They are maintained here, and the Dive Kit app reads them from this repository. Each locale has one file per base dataset, `datasets/i18n/<locale>/dive-signals.json` and `datasets/i18n/<locale>/checklists.json`, whose `strings` map a base id to that record's translated fields:
 
 ```json
 "strings": {

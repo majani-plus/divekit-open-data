@@ -213,9 +213,9 @@ their translations from this repository. When you change it:
 
 ### Translations
 
-The dive signals and checklists are also available in German (`de`), Polish (`pl`), Russian
-(`ru`), Swedish (`sv`), Turkish (`tr`), Chinese (`zh`) and Korean (`ko`). The checklist
-and signal translations are maintained here and read by the Dive Kit app: edit them directly in
+The dive signals and checklists are also available in German (`de`), Spanish for Spain (`es`)
+and Latin America (`es-419`), Polish (`pl`), Russian (`ru`), Swedish (`sv`), Turkish (`tr`),
+Chinese (`zh`) and Korean (`ko`). The checklist and signal translations are maintained here and read by the Dive Kit app: edit them directly in
 `datasets/i18n/<locale>/`.
 
 Each locale has one file per base dataset: `datasets/i18n/<locale>/dive-signals.json` and

@@ -1,0 +1,385 @@
+{
+  "$schema": "https://open.divekit.app/schemas/translations/translations.schema.v1.0.0.json",
+  "meta": {
+    "version": "2026.12.14.1",
+    "generated_at": "2026-12-14T12:00:00Z",
+    "locale": "es",
+    "base": "dive-signals.json",
+    "license": "CC-BY-4.0",
+    "source": "Dive Kit app translations"
+  },
+  "strings": {
+    "hand-core-ok": {
+      "name": "OK",
+      "description": "Forma un círculo con el pulgar y el índice y extiende los demás dedos. Todo va bien. También se usa como pregunta: \"¿Todo OK?\". Si todo va bien, responde con la misma señal."
+    },
+    "hand-core-problem": {
+      "name": "Problema / No OK",
+      "description": "Mano plana, palma hacia abajo, balanceándola de un lado a otro. Algo va mal. Después, señala el origen del problema."
+    },
+    "hand-core-end-dive": {
+      "name": "Terminar la inmersión / Subir",
+      "description": "Pulgar hacia arriba. Termina la inmersión de inmediato y empieza un ascenso controlado a la superficie."
+    },
+    "hand-core-descend": {
+      "name": "Bajar / Descender",
+      "description": "Pulgar hacia abajo. Empieza un descenso controlado. También sirve para pedir al compañero que descienda."
+    },
+    "hand-core-level-off": {
+      "name": "Estabilizarse / Mantener la profundidad",
+      "description": "Mano plana, palma hacia abajo, en horizontal. Mantén la profundidad actual: deja de subir o de bajar."
+    },
+    "hand-core-stop": {
+      "name": "Alto",
+      "description": "Palma abierta hacia el compañero, dedos hacia arriba. Detente de inmediato y mantén la posición."
+    },
+    "hand-core-up": {
+      "name": "Arriba",
+      "description": "Índice apuntando hacia arriba. Indica una dirección o algo que está encima: \"mira ahí arriba\" o \"hay algo sobre nosotros\". No la confundas con el pulgar hacia arriba, que significa terminar la inmersión y subir."
+    },
+    "hand-core-pressure-check": {
+      "name": "Control de presión / ¿Cuánto aire te queda?",
+      "description": "Dos dedos golpeando la palma abierta de la otra mano. Mira tu manómetro e indica el aire que te queda, o pregunta al compañero cuánto aire le queda."
+    },
+    "hand-core-safety-stop": {
+      "name": "Parada de seguridad",
+      "description": "Tres dedos extendidos (mostrando un 3), con la mano en horizontal. Haz una parada de seguridad de 3 minutos a 5 m (15 ft)."
+    },
+    "hand-core-turn-around": {
+      "name": "Dar la vuelta / Iniciar el retorno",
+      "description": "Gira el índice en círculo. Cambia de sentido y empieza a volver."
+    },
+    "hand-core-look-at": {
+      "name": "Mira / Observa",
+      "description": "Dos dedos apuntando a tus propios ojos y luego en una dirección. Mírame, o mira lo que te señalo."
+    },
+    "hand-core-come-here": {
+      "name": "Ven aquí",
+      "description": "Gesto de llamada con la mano o los dedos. Acércate a mí."
+    },
+    "hand-core-you-lead": {
+      "name": "Tú guías / Ve delante",
+      "description": "Ambas manos con el índice extendido. Apunta con un dedo a la persona que debe guiar y luego coloca ese dedo delante del otro. La persona indicada pasa a ir delante y la otra la sigue detrás."
+    },
+    "hand-core-get-with-buddy": {
+      "name": "Ponte con tu compañero",
+      "description": "Ambos índices extendidos, juntándolos hasta que se toquen. Quédate cerca de tu compañero, mantén el contacto con él y no te separes."
+    },
+    "hand-core-hold-hands": {
+      "name": "Ir de la mano / Unirse",
+      "description": "Tiende la mano a tu compañero. Para ir de la mano al navegar con poca visibilidad o con corriente fuerte."
+    },
+    "hand-core-help": {
+      "name": "Ayuda / Socorro (superficie)",
+      "description": "Agita un brazo por encima de la cabeza en superficie. Se necesita ayuda urgente. Señal universal de socorro."
+    },
+    "hand-core-danger": {
+      "name": "Peligro / Riesgo",
+      "description": "Cierra el puño y golpea con un gesto rápido hacia el peligro. Peligro en la dirección indicada, mantente alerta."
+    },
+    "hand-core-share-air": {
+      "name": "Compartir aire / Sin aire",
+      "description": "Dos señales. SIN AIRE: pasa la mano plana por delante de la garganta como si la cortaras. COMPARTIR AIRE: da un toque en tu propio regulador y luego mueve la mano hacia delante, hacia tu compañero. Petición para compartir el suministro de aire del compañero."
+    },
+    "hand-core-ears-not-clearing": {
+      "name": "Los oídos no compensan",
+      "description": "Señala la oreja con un dedo. No consigues compensar la presión de los oídos. Puede que haga falta subir un poco."
+    },
+    "hand-core-cramp": {
+      "name": "Calambre",
+      "description": "Haz con la mano el gesto de apretar, como si estrujaras una pelota antiestrés, y luego señala el músculo afectado. Calambre en el lugar indicado."
+    },
+    "hand-core-cold": {
+      "name": "Frío",
+      "description": "Cruza los brazos sobre el pecho, como abrazándote, y tirita. Sensación de frío; puede que haya que terminar la inmersión."
+    },
+    "hand-core-calm-down": {
+      "name": "Más despacio / Calma",
+      "description": "Ambas manos con las palmas hacia abajo, presionando despacio hacia abajo. Reduce la velocidad, respira despacio, relájate."
+    },
+    "hand-core-narcosis": {
+      "name": "Narcosis",
+      "description": "Dedo girando en espiral junto a la sien (el gesto de \"estar loco\"). Síntomas de narcosis por nitrógeno. Avisa al compañero y empieza a subir a menos profundidad."
+    },
+    "hand-core-broken-equipment": {
+      "name": "Material averiado",
+      "description": "Ambas manos delante del cuerpo, con el gesto de partir un palo por la mitad. Hay material roto o que falla."
+    },
+    "hand-core-need-weight": {
+      "name": "Necesito lastre",
+      "description": "Puño empujando hacia abajo contra el muslo. Cuesta descender; hace falta más lastre."
+    },
+    "hand-core-deploy-smb": {
+      "name": "Lanzar la boya de superficie (SMB)",
+      "description": "Una mano con un gesto de soltar hacia arriba, como cuando se suelta una boya hacia la superficie. Voy a lanzar mi boya de superficie, o pido al compañero que lance la suya."
+    },
+    "hand-core-boat": {
+      "name": "Barco",
+      "description": "Manos juntas formando el casco de un barco, con un balanceo. Se refiere al barco de buceo o a dónde está."
+    },
+    "hand-core-talk": {
+      "name": "Hablemos",
+      "description": "Dedos y pulgar juntos, abriéndolos y cerrándolos varias veces como una boca que habla. Necesito hablar contigo. Suele significar que hay que subir a superficie para hablar."
+    },
+    "hand-technical-hold": {
+      "name": "Mantener la posición",
+      "description": "Puño cerrado y quieto delante del cuerpo. Mantén tu posición y espera. No te muevas hasta una nueva señal. Distinta de \"alto\", que se hace con la palma abierta."
+    },
+    "hand-technical-ascend": {
+      "name": "Subir",
+      "description": "Mano plana, palma hacia abajo, que sube siguiendo una curva sin cambiar la postura plana. Empieza a subir a la velocidad adecuada."
+    },
+    "hand-technical-level-off": {
+      "name": "Estabilizarse",
+      "description": "Mano plana, palma hacia abajo, con un movimiento horizontal. Deja de moverte en vertical y mantén la profundidad actual."
+    },
+    "hand-technical-time": {
+      "name": "Tiempo",
+      "description": "Toca la muñeca donde iría el reloj, o señala tu ordenador de buceo. Pregunta por el tiempo: tiempo total, tiempo de fondo restante o tiempo hasta la superficie (TTS). Responde con señales de números."
+    },
+    "hand-technical-pressure-check": {
+      "name": "Control de presión",
+      "description": "Cierra el puño y apriétalo dos veces rápido, como si estrujaras una pelota antiestrés. Señal de presión a una mano de TDI. Comprueba e indica la presión de la botella con señales de números."
+    },
+    "hand-technical-deco": {
+      "name": "Deco",
+      "description": "Levanta el meñique. Sirve para comunicar o preguntar las obligaciones de descompresión. Se usa a menudo para preguntar el TTS (tiempo hasta la superficie) de un compañero. Sigue con señales de números para indicar el tiempo de deco."
+    },
+    "hand-technical-gas-switch": {
+      "name": "Cambio de gas",
+      "description": "Índice y corazón extendidos, con un giro delante del regulador. Indica un cambio a otro gas. Confirma con tu compañero a qué gas cambias."
+    },
+    "hand-technical-bubbles": {
+      "name": "Burbujas / Fuga",
+      "description": "Pulgar e índice/corazón abriéndose y cerrándose como una pinza, como burbujas que suben. Fuga de gas: salen burbujas del equipo."
+    },
+    "hand-technical-s-drill": {
+      "name": "S-drill",
+      "description": "Dibuja una \"S\" en el aire con el índice. S-drill de TDI: comprueba que puedes dar el latiguillo largo sin problemas, busca burbujas o fugas y comprueba que tu compañero no tiene enredos. Se hace al principio de la inmersión, antes de terminar el descenso."
+    },
+    "hand-technical-light": {
+      "name": "Linterna",
+      "description": "Yemas de los dedos juntas; luego se abren, se cierran y se abren de nuevo varias veces. Imita una linterna que destella. Encender la linterna, ajustarla o cualquier comunicación sobre la linterna."
+    },
+    "hand-technical-reel": {
+      "name": "Carrete",
+      "description": "Pulgar apretado contra los dedos planos, con un movimiento circular de enrollar. Sacar el carrete, recoger hilo o hablar del carrete."
+    },
+    "hand-technical-line": {
+      "name": "Hilo",
+      "description": "Cruza el índice y el corazón. Hace referencia a un hilo guía, un hilo de cueva o un hilo de distancia."
+    },
+    "hand-technical-tie-off": {
+      "name": "Amarre",
+      "description": "Haz la señal de hilo (índice y corazón cruzados) y dibuja un círculo en el aire. Fijar el hilo, hacer un amarre."
+    },
+    "hand-technical-entangled": {
+      "name": "Enredo",
+      "description": "Haz la señal de hilo (índice y corazón cruzados) y dibuja un infinito en el aire. Atrapado en un hilo, una red o algas. Necesita ayuda."
+    },
+    "hand-technical-lock": {
+      "name": "Bloquear / Fijar",
+      "description": "Los dos índices enganchados como eslabones de una cadena. Bloquear la posición, fijar el material en su sitio."
+    },
+    "hand-technical-wrap": {
+      "name": "Enrollar",
+      "description": "Rodea el puño de una mano con la otra mano. Enrollar el hilo o procedimiento de enrollado."
+    },
+    "hand-technical-cleanup": {
+      "name": "Ordenar el material",
+      "description": "Ambas manos con un gesto de recoger hacia el cuerpo. Guarda el material suelto, sujeta latiguillos o hilos colgando y ordena tu configuración antes de moverte."
+    },
+    "hand-technical-question": {
+      "name": "Pregunta / ¿Qué?",
+      "description": "Índice doblado en forma de signo de interrogación. Para hacer una pregunta o mostrar que no entiendes. ¿Qué pasa? ¿Qué quieres decir?"
+    },
+    "hand-technical-zero": {
+      "name": "Cero (0)",
+      "description": "Forma una O con el pulgar y el índice, o muestra el puño cerrado. Número cero. Se usa con otras señales de números para comunicar valores de presión o de tiempo."
+    },
+    "hand-technical-one": {
+      "name": "Uno (1)",
+      "description": "Un dedo (el índice) extendido, palma hacia fuera. Número uno. Sirve para comunicar presión (bar/psi), tiempo, profundidad u otros valores."
+    },
+    "hand-technical-two": {
+      "name": "Dos (2)",
+      "description": "Dos dedos (índice y corazón) extendidos, palma hacia fuera. Número dos."
+    },
+    "hand-technical-three": {
+      "name": "Tres (3)",
+      "description": "Tres dedos (índice, corazón y anular) extendidos, palma hacia fuera. Número tres."
+    },
+    "hand-technical-four": {
+      "name": "Cuatro (4)",
+      "description": "Cuatro dedos extendidos (pulgar recogido), palma hacia fuera. Número cuatro."
+    },
+    "hand-technical-five": {
+      "name": "Cinco (5)",
+      "description": "Los cinco dedos extendidos, palma abierta hacia fuera. Número cinco. Para la presión, también significa 50 bar / 500 psi."
+    },
+    "hand-technical-six": {
+      "name": "Seis (6)",
+      "description": "Mano de lado con el dorso hacia fuera y un dedo extendido. Estilo TDI: los números del 6 al 9 se hacen con la mano de lado para distinguirlos del 1 al 4. Número seis."
+    },
+    "hand-technical-seven": {
+      "name": "Siete (7)",
+      "description": "Mano de lado con el dorso hacia fuera y dos dedos extendidos. Estilo TDI: los números del 6 al 9 se hacen con la mano de lado para distinguirlos del 1 al 4. Número siete."
+    },
+    "hand-technical-eight": {
+      "name": "Ocho (8)",
+      "description": "Mano de lado con el dorso hacia fuera y tres dedos extendidos. Estilo TDI: los números del 6 al 9 se hacen con la mano de lado para distinguirlos del 1 al 4. Número ocho."
+    },
+    "hand-technical-nine": {
+      "name": "Nueve (9)",
+      "description": "Mano de lado con el dorso hacia fuera y cuatro dedos extendidos. Estilo TDI: los números del 6 al 9 se hacen con la mano de lado para distinguirlos del 1 al 4. Número nueve."
+    },
+    "hand-fish-id-shark": {
+      "name": "Tiburón",
+      "description": "Mano plana sobre la cabeza imitando la aleta dorsal. Avistamiento de tiburón."
+    },
+    "hand-fish-id-hammerhead": {
+      "name": "Tiburón martillo",
+      "description": "Puños a los lados de la cabeza, extendidos hacia fuera como un martillo. Avistamiento de tiburón martillo."
+    },
+    "hand-fish-id-manta-ray": {
+      "name": "Manta",
+      "description": "Brazos abiertos con un aleteo lento y elegante, como alas. Avistamiento de manta."
+    },
+    "hand-fish-id-dolphin": {
+      "name": "Delfín",
+      "description": "Mano ondulando, subiendo y bajando como un delfín al nadar. Avistamiento de delfín."
+    },
+    "hand-fish-id-turtle": {
+      "name": "Tortuga",
+      "description": "Un puño cubierto con la otra mano plana, con los pulgares girando como aletas. Avistamiento de tortuga marina."
+    },
+    "hand-fish-id-seal": {
+      "name": "Foca / León marino",
+      "description": "Manos juntas por las muñecas, aleteando como aletas. Avistamiento de foca o de león marino."
+    },
+    "hand-fish-id-stingray": {
+      "name": "Raya",
+      "description": "Manos planas juntas, con un movimiento ondulante y un gesto de cola que azota. Avistamiento de raya."
+    },
+    "hand-fish-id-blue-spotted-ray": {
+      "name": "Raya de puntos azules",
+      "description": "Mano plana ondulando como una raya que nada; luego toca con las yemas el dorso de la mano para indicar los puntos. Avistamiento de raya de puntos azules."
+    },
+    "hand-fish-id-napoleon": {
+      "name": "Pez napoleón",
+      "description": "Puño sobre la frente imitando la joroba. Avistamiento de pez napoleón."
+    },
+    "hand-fish-id-barracuda": {
+      "name": "Barracuda",
+      "description": "Golpea el antebrazo con la otra mano como un cuchillo. Representa el cuerpo alargado y el perfil afilado de la barracuda. Avistamiento de barracuda."
+    },
+    "hand-fish-id-tuna": {
+      "name": "Atún",
+      "description": "Movimiento rápido de la mano con forma de torpedo. Avistamiento de un pez pelágico grande y rápido."
+    },
+    "hand-fish-id-triggerfish": {
+      "name": "Pez ballesta",
+      "description": "Dedo como si apretara un gatillo. Avistamiento de pez ballesta. Puede ser territorial."
+    },
+    "hand-fish-id-angelfish": {
+      "name": "Pez ángel",
+      "description": "Dibuja un halo sobre la cabeza con el dedo. Avistamiento de pez ángel."
+    },
+    "hand-fish-id-pufferfish": {
+      "name": "Pez globo",
+      "description": "Mejillas hinchadas y manos que se abren alrededor de la cara. Avistamiento de pez globo o pez cofre."
+    },
+    "hand-fish-id-trumpetfish": {
+      "name": "Pez trompeta",
+      "description": "Manos en la boca como una trompeta, extendidas hacia delante. Avistamiento de pez trompeta o pez corneta."
+    },
+    "hand-fish-id-moray": {
+      "name": "Morena",
+      "description": "La mano se abre y se cierra como la boca de la morena, y el brazo ondula como su cuerpo. Avistamiento de morena."
+    },
+    "hand-fish-id-lionfish": {
+      "name": "Pez león",
+      "description": "Dedos abiertos como espinas que salen de la cara. Avistamiento de pez león. Venenoso: mantén la distancia."
+    },
+    "hand-fish-id-scorpionfish": {
+      "name": "Pez escorpión",
+      "description": "Dedos abiertos, mano baja como un pez camuflado en el fondo. Avistamiento de pez escorpión. Venenoso: no lo toques."
+    },
+    "hand-fish-id-stonefish": {
+      "name": "Pez piedra",
+      "description": "Puño como una piedra en el fondo. Avistamiento de pez piedra. Extremadamente venenoso: mantén la distancia."
+    },
+    "hand-fish-id-crocodilefish": {
+      "name": "Pez cocodrilo",
+      "description": "Mantén la mano plana abajo (cerca del fondo) y luego haz con los dedos contra la palma el gesto de cerrar una mandíbula larga. Avistamiento de pez cocodrilo, pez de cabeza plana u otro depredador de fondo."
+    },
+    "hand-fish-id-octopus": {
+      "name": "Pulpo",
+      "description": "Dedos que se agitan hacia fuera desde la palma como tentáculos. Avistamiento de pulpo."
+    },
+    "hand-fish-id-seahorse": {
+      "name": "Caballito de mar",
+      "description": "Puño curvado con el pulgar extendido como el hocico del caballito. Avistamiento de caballito de mar."
+    },
+    "hand-fish-id-nudibranch": {
+      "name": "Nudibranquio",
+      "description": "Dos dedos sobre la cabeza moviéndose como rinóforos (las antenas del nudibranquio); luego junta los dedos para mostrar que es pequeño. Avistamiento de nudibranquio o babosa de mar, normalmente diminuto y de colores."
+    },
+    "hand-fish-id-jellyfish": {
+      "name": "Medusa",
+      "description": "Mano que se abre y se cierra con pulsos, con los dedos colgando hacia abajo. Hay medusas en la zona. Evita el contacto."
+    },
+    "hand-fish-id-crab": {
+      "name": "Cangrejo",
+      "description": "Gesto de pinza con el índice y el pulgar. Avistamiento de cangrejo."
+    },
+    "hand-fish-id-shrimp": {
+      "name": "Gamba",
+      "description": "Dos dedos en la frente como antenas, indicando un tamaño pequeño. Avistamiento de gamba."
+    },
+    "hand-fish-id-small-creature": {
+      "name": "Criatura pequeña",
+      "description": "Junta mucho el pulgar y el índice para indicar un tamaño diminuto y luego señala el lugar. Criatura pequeña o macro a la vista. Mira con atención la zona indicada."
+    },
+    "light-ok": {
+      "name": "OK (linterna)",
+      "description": "Círculo grande y lento con el haz de la linterna. Todo va bien. Sirve como señal y como respuesta."
+    },
+    "light-attention": {
+      "name": "Atención",
+      "description": "Barre con el haz de la linterna en horizontal por el campo de visión del compañero. Llama su atención para comunicarte."
+    },
+    "light-emergency": {
+      "name": "Emergencia",
+      "description": "Sacudidas rápidas y continuas de la linterna, con un movimiento errático. Situación de emergencia, se necesita ayuda inmediata."
+    },
+    "touch-contact-ok": {
+      "name": "OK",
+      "description": "Dos apretones deliberados en el brazo o la mano del compañero. Todo va bien. Responde con la misma señal."
+    },
+    "touch-contact-stop": {
+      "name": "Alto",
+      "description": "Un único apretón firme. Detente de inmediato y mantén la posición."
+    },
+    "touch-contact-hold": {
+      "name": "Mantener / Esperar",
+      "description": "Mantén un agarre firme sin moverte. Quédate aquí, mantén la posición, espera."
+    },
+    "touch-contact-ascend": {
+      "name": "Ascender / Subir",
+      "description": "Empuja hacia arriba el brazo del compañero. Muévete hacia arriba, empieza el ascenso."
+    },
+    "touch-contact-descend": {
+      "name": "Descender / Bajar",
+      "description": "Empuja hacia abajo el brazo del compañero. Muévete hacia abajo, continúa el descenso."
+    },
+    "touch-contact-left-right": {
+      "name": "Izquierda / Derecha",
+      "description": "Tira del brazo hacia un lado. Muévete a la izquierda o a la derecha según se indique."
+    },
+    "touch-contact-forward-backward": {
+      "name": "Adelante / Atrás",
+      "description": "Tira o empuja a lo largo del brazo en horizontal. Muévete hacia delante o hacia atrás en la dirección indicada."
+    }
+  }
+}
