@@ -1,8 +1,8 @@
 {
   "$schema": "https://open.divekit.app/schemas/agencies/agencies.schema.v1.1.0.json",
   "meta": {
-    "version": "2026.11.23.1",
-    "generated_at": "2026-11-23T00:00:00Z"
+    "version": "2026.12.05.1",
+    "generated_at": "2026-12-05T00:00:00Z"
   },
   "agencies": [
     {
@@ -350,6 +350,23 @@
       "standards_bodies": ["standards-rstc-europe", "standards-euf"],
       "notes": "German recreational, technical and freediving training agency based in Essen that issues its own certifications (written i.a.c. on its cards and site). Trains to RSTC Europe minimum standards and also issues CMAS-branded cards.",
       "updated_at": "2026-11-23T00:00:00Z"
+    },
+    {
+      "id": "agency-pss",
+      "name": "Professional Scuba Schools",
+      "abbr": "PSS",
+      "website": "https://www.pssworldwide.org",
+      "status": "active",
+      "historical_names": [],
+      "regions": ["Global"],
+      "links": [
+        "https://www.pssworldwide.org/en/recreational.htm",
+        "https://www.pssworldwide.org/en/professional-pss.htm",
+        "https://www.pssworldwide.org/en/verifyAffiliateCertification.aspx"
+      ],
+      "standards_bodies": ["standards-rstc-europe"],
+      "notes": "Italian-headquartered international agency with recreational, freediving, technical, emergency and instructor programs; online certification verification. Listed as an RSTC Europe member.",
+      "updated_at": "2026-12-05T00:00:00Z"
     }
   ]
 }
