@@ -414,6 +414,7 @@ check_agency_logos() {
     fi
     
     local missing_logos=()
+    local unscalable_logos=()
     local found_count=0
     local total_count=0
     
@@ -432,6 +433,11 @@ check_agency_logos() {
         if [ -f "$logo_svg" ] || [ -f "$logo_png" ]; then
             found_count=$((found_count + 1))
             if [ -f "$logo_svg" ]; then
+                # Without a viewBox an SVG drawn at a fixed size (the app's logo tile)
+                # is clipped to its top-left corner instead of scaled to fit.
+                if ! grep -q 'viewBox=' "$logo_svg"; then
+                    unscalable_logos+=("$agency_id")
+                fi
                 echo -e "${GREEN}   ✓ ${agency_id}.svg${NC}"
             else
                 echo -e "${GREEN}   ✓ ${agency_id}.png${NC}"
@@ -457,7 +463,15 @@ check_agency_logos() {
     else
         echo -e "${GREEN}✅ All ${total_count} agencies have logo files${NC}"
     fi
-    
+
+    if [ ${#unscalable_logos[@]} -gt 0 ]; then
+        echo -e "${RED}❌ ERROR: SVG logos without a viewBox (they cannot scale to the logo tile):${NC}"
+        for logo_id in "${unscalable_logos[@]}"; do
+            echo -e "${RED}   - ${logo_id}.svg (add viewBox=\"0 0 <width> <height>\" to the <svg> element)${NC}"
+        done
+        VALIDATION_FAILED=1
+    fi
+
     echo ""
 }
 
